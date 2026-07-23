@@ -1,0 +1,13 @@
+# py-risk-register
+
+RiskRegister is a small local command-line utility that grows in focused stages.
+
+Current stage: 9
+Latest focus: Add note creation and listing
+
+## Goals
+
+- Keep simple local records.
+- Store data in readable JSON.
+- Provide a compact CLI.
+- Cover the core behavior with tests.
